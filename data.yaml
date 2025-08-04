@@ -1,0 +1,11 @@
+train: dataset1/train/images
+val: dataset1/valid/images
+nc: 1
+names: ['receipt']
+
+roboflow:
+  workspace: ilai-k-pp5lo
+  project: receiptextractoris
+  version: 1
+  license: CC BY 4.0
+  url: https://universe.roboflow.com/ilai-k-pp5lo/receiptextractoris/dataset/1
